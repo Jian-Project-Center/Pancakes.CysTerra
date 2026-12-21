@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>netstandard2.1</TargetFramework>
-    <Version>0.4.7.3</Version>
+    <Version>0.4.8.0</Version>
     <IsExtensionProject>true</IsExtensionProject>
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
@@ -12,9 +12,9 @@
     <Description>用于生成 PancakesAPI语音消息的组件。</Description>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Cryville.EEW" Version="0.8.14" ExcludeAssets="runtime" />
+    <PackageReference Include="Cryville.EEW" Version="0.8.16" ExcludeAssets="runtime" />
     <PackageReference Include="Cryville.EEW.TTS" Version="0.8.1" ExcludeAssets="runtime" />
-    <PackageReference Include="Cryville.EEW.Analyzer" Version="0.8.7" ExcludeAssets="runtime" />
+    <PackageReference Include="Cryville.EEW.Analyzer" Version="0.8.16" ExcludeAssets="runtime" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Pancakes.CysTerra\Pancakes.CysTerra.csproj" />
